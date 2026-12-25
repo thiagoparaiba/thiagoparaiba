@@ -11,7 +11,7 @@ Estou construindo minha carreira em segurança da informação mesclada com inte
 
 ## 🚀 Estudando agora
 - **Bootcamp AWS – Cibersegurança** (DIO + AWS Treina Brasil) — Linux, redes, segurança na AWS e projeto final com agente de IA
-- Certificados concluídos: *Fundamentos da IA Moderna* e *Boas-vindas ao Bootcamp AWS – Cibersegurança*
+- Certificados concluídos: *Boas-vindas ao Bootcamp AWS – Cibersegurança*, *Fundamentos da IA Moderna*, *Potencializando Seus Estudos e Carreira com IA* e *Introdução à Engenharia de Prompts*
 
 ## 🛠️ O que eu sei / estou praticando
 - Redes e fundamentos de cibersegurança
